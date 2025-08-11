@@ -28,8 +28,8 @@ shop_project/                   # Django project root
 │   ├── models.py                # Product, Category, Order models
 │   ├── serializers.py           # DRF serializers for API
 │   ├── tests.py                 # Unit tests
-│   ├── urls.py                  # App-specific routes
-│   ├── views.py                 # API and view logic
+│   ├── urls.py                  # App-specific
+ logic
 │
 ├── templates/                   # HTML templates (if using Django templates)
 │   ├── base.html
